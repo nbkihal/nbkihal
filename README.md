@@ -1,22 +1,95 @@
-# 💫 About Me:
-Student at the Higher School of Computer Science in Algeria, seeking to develop my skills and passionate about software development.
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kihal-ayoub-219b39298)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=vercel&logoColor=white)](https://portfolio-iota-flame-pj9ps9k7sy.vercel.app/)
-
-
-
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
-
-
+<h1 align="center">Hi, I'm Ayoub Kihal 👋</h1>
+ 
+<p align="center">
+  <a href="https://portfolio-iota-flame-pj9ps9k7sy.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=C0392B&center=true&vCenter=true&width=620&lines=Full-Stack+%26+AI+Developer;Software+Engineering+student+%40+ESI+Algiers;I+turn+ambitious+ideas+into+products+that+ship" alt="Full-Stack & AI Developer · Software Engineering student @ ESI Algiers" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://linkedin.com/in/kihal-ayoub-219b39298"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://portfolio-iota-flame-pj9ps9k7sy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:nb_kihal@esi.dz"><img src="https://img.shields.io/badge/Email-C0392B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=nbkihal&style=for-the-badge&color=555555&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 ---
-[![](https://komarev.com/ghpvc/?username=nbkihal&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+ 
+## 💫 About me
+ 
+I'm a software engineering student at the **École Nationale Supérieure d'Informatique (ESI), Algiers**, and a freelance developer. I build full-stack platforms, AI-integrated tools and multi-agent systems — and I care about shipping things people actually use.
+ 
+- 🏢 Leading the secure rebuild of **Staff Pro v2**, a multi-company HR attendance app running in production at **Wecan Services**
+- 🤖 Exploring **LLM agents** and multi-agent orchestration (LangChain, Gemini, Claude)
+- 📊 Sharpening my **data, AI and algorithms** skills — data analysis, graph algorithms, heuristics
+- 🤝 HR Lead at the **Club Scientifique de l'ESI (CSE)**: recruitment, onboarding, volunteer teams
+- 🌍 Languages: Arabic · French · English
+## 🚀 Featured projects
+ 
+| Project | What it is | Stack |
+|---|---|---|
+| [**Staff Pro v2**](https://portfolio-iota-flame-pj9ps9k7sy.vercel.app/projects/staff-pro) | Multi-company HR & attendance SaaS for web, Android and iOS | JavaScript · Firebase · PWA |
+| [**Refactoring Swarm**](https://portfolio-iota-flame-pj9ps9k7sy.vercel.app/projects/refactoring-swarm) | Four-agent LLM system that refactors Python codebases | Python · LangChain · Gemini |
+| [**Medical Document Reconstruction**](https://portfolio-iota-flame-pj9ps9k7sy.vercel.app/projects/medical-documents) | Front-end that rebuilds medical documents from API data and exports PDFs | React · TypeScript · pdf-lib |
+| [**Traveleo**](https://portfolio-iota-flame-pj9ps9k7sy.vercel.app/projects/traveleo) | Dockerized travel platform | Django · Docker |
+| [**AI-Powered CV Generator**](https://portfolio-iota-flame-pj9ps9k7sy.vercel.app/projects/ai-cv-generator) | AI tool that drafts and formats CVs, built for commercial use | HTML · Anthropic API |
+| [**2048 Stages**](https://portfolio-iota-flame-pj9ps9k7sy.vercel.app/projects/2048-stages) · [**Logic**](https://portfolio-iota-flame-pj9ps9k7sy.vercel.app/projects/logic) | Mobile puzzle games | Flutter · Dart |
+ 
+More on my [portfolio](https://portfolio-iota-flame-pj9ps9k7sy.vercel.app/).
+ 
+## 💻 Tech stack
+ 
+**Languages**
+ 
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+ 
+**Frontend & mobile**
+ 
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+ 
+**Backend & data**
+ 
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404d59?style=for-the-badge&logo=express&logoColor=61DAFB)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Postgres](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
+ 
+**AI**
+ 
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+ 
+**Tools**
+ 
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+ 
+## 📈 GitHub activity
+ 
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nbkihal&show_icons=true&hide_border=true&theme=transparent&title_color=C0392B&icon_color=C0392B" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nbkihal&layout=compact&hide_border=true&theme=transparent&title_color=C0392B" alt="Top languages" />
+</p>
+## 📫 Let's work together
+ 
+I'm open to freelance projects, internships and hackathon/datathon teams. Reach me on [LinkedIn](https://linkedin.com/in/kihal-ayoub-219b39298) or at [nb_kihal@esi.dz](mailto:nb_kihal@esi.dz).
+ 
